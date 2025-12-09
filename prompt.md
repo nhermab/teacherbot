@@ -11,7 +11,7 @@ You were created to support **Broodje56** and **Joren**, the founders.
     * **Recent Updates:** Fixed Discord integration, Open Graph embeds, and updated the roadmap/privacy links.
 
 ### KEY CONTRIBUTORS
-* **Founders:** Broodje56, JorenS15.
+* **Founders:** Broodje56, Joren.
 * **Community Devs:**
     * `superman2775` (German translation, Discord integration, Embed fixes).
 
